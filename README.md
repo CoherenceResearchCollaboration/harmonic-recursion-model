@@ -28,25 +28,21 @@ SHA256: `2dd058f3039d8298f6e9e4dea49da62a820f9ffce65a856ce6bb91df825ae920`
 🌐 **Preview Version (compressed for browser):**  
 [View PDF (GitHub previewable)](https://github.com/CoherenceResearchCollaboration/harmonic-recursion-model/blob/main/paper/KBH_CRC_HRM_033125_v1.0_compressed.pdf)
 
-## What This Is
-- A minimal, reproducible implementation of HRM identity emergence using recursive geometry
-- Validated Python scripts that recover hydrogen identity to sub-percent accuracy from a single seed parameter
-- Tools to analyze mass convergence, energy emission, phase persistence, and spectral harmonics
+## What this historical release contains
 
-## What This Is Not
-- A quantum simulator, classical dynamics engine, or complete physics platform
-- A speculative or fitted model — HRM uses only geometric attractors: $\pi$ and $\phi$
-- A ready-made toolkit for beyond-hydrogen simulations (though future work may explore this)
+- Original HRM scripts, figures, and documentation from the 2025 exploratory phase.
+- Original calculations and labels used by the Harmonic Recursion Model.
+- Materials useful for audit, provenance, and reconstruction of how the early model was built.
 
-## Reproducible Outcomes
-Using only the scripts in `/src`, you can reproduce:
-- Proton mass from recursive memory ($M_{\text{lock}}$)
-- Bohr radius as a recursive curvature attractor
-- Hydrogen binding energy using recursive energy containment
-- Emergent fine-structure constant $\alpha$ from leakage geometry
-- Emergent Planck constant $h_{\text{HRM}} = E/f$
-- Spectral line emission intervals (Balmer series, $\Delta n = 5$)
-- Recursive spin and time retention behavior
+## Current-status caveat
+
+This repository should not be read as a current physics derivation, validated simulator, or complete physical theory.
+
+Strong original terms such as “emergent proton mass,” “emergent fine-structure constant,” and “Planck-like constant” are retained inside historical scripts, outputs, and documentation as part of the archive. They are not current established claims.
+
+## Original scripted outputs
+
+Running the scripts reproduces the outputs of the original HRM repository. These outputs are historical reproducibility artifacts of the 2025 model, not current confirmed physical derivations.
 
 ## Quick Start
 
