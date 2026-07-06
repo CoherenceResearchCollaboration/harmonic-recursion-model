@@ -1,5 +1,21 @@
 # Harmonic Recursion Model (HRM)
 
+# Status notice
+
+This repository is preserved as a historical research artifact from an early exploratory phase.
+
+It is **not** the current claim ceiling of Kelly B. Heaton / Lucerna Veritas. The strong physical interpretations in this repository should be read as part of the developmental record, not as current established claims.
+
+The current program has moved to a Determinacy-governed audit framework: claims are classified by representation, evidence tier, closure status, quarantine status, and release criteria.
+
+Current research home:
+
+https://www.lucernaveritas.ai/
+
+The historic record follows.
+
+---
+
 This repository contains the reference implementation of the Harmonic Recursion Model (HRM), a generative framework for mass, light, energy, spin, and time emerging from recursive coherence. It is intended to support scientific review, verification, and early-stage exploration of HRM by physicists, complexity theorists, and coherence researchers.
 
 ## 📄 Read the HRM Paper
